@@ -1,0 +1,44 @@
+E-COMMERCE CONVERSION RATE ANALYSIS - SUMMARY REPORT
+=======================================================
+
+Total sessions analyzed: 57,827
+Date range: 2024-01-01 to 2024-12-31
+Overall conversion rate: 12.24%
+Total purchases: 7,076
+Total revenue: $326,261.78
+Average order value: $46.11
+
+Funnel Stage Counts:
+           Stage  Sessions  DropOffRate
+          Viewed     57827          NaN
+   Added to Cart     18369    68.234562
+Reached Checkout     10156    44.711198
+       Purchased      7076    30.326900
+
+Conversion Rate by Traffic Source (%):
+ TrafficSource  Purchased
+         Email  19.224784
+        Direct  15.500000
+   Paid Search  14.156158
+Organic Search  11.291819
+      Referral  10.333692
+  Social Media   5.133153
+
+Conversion Rate by Device (%):
+ Device  Purchased
+Desktop  19.663064
+ Tablet  10.783250
+ Mobile   8.068992
+
+Average Order Value by Traffic Source ($):
+ TrafficSource  OrderValue
+      Referral   47.478854
+   Paid Search   47.088511
+  Social Media   46.616297
+         Email   45.887447
+Organic Search   45.755033
+        Direct   44.826016
+
+Best converting month: 2024-12 (12.79%)
+Top converting traffic source: Email (19.22%)
+Top converting device: Desktop (19.66%)
